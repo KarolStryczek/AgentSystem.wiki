@@ -5,4 +5,7 @@ Usługa kolejkowa:
 Agent:
  - Nadanie obszaru
  - Rozpoczęcie wyznaczania trasy
- - Informacja, o żądaniu wyznaczenia trasy
+ - Informacja o evencie (żądanie kontynuowania wyznaczania trasy)
+
+API Gateway:
+ - Odebranie finalnej trasy
