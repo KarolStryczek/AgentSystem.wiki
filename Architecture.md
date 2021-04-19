@@ -1,13 +1,3 @@
 Here i place for architecture staff.
 
-<!DOCTYPE html>
-<html>
-<head>
-<title>systemy_rozproszone.html</title>
-<meta charset="utf-8"/>
-</head>
-<body>
-<div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph="{&quot;highlight&quot;:&quot;#0000ff&quot;,&quot;nav&quot;:true,&quot;resize&quot;:true,&quot;xml&quot;:&quot;&lt;mxfile host=\&quot;app.diagrams.net\&quot; modified=\&quot;2021-04-19T22:05:25.671Z\&quot; agent=\&quot;5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.128 Safari/537.36\&quot; etag=\&quot;hkxTIhl1CFsM5GONPOHe\&quot; version=\&quot;14.6.3\&quot; type=\&quot;device\&quot;&gt;&lt;diagram id=\&quot;TgJWoqwvN5bzBZYgSkmc\&quot; name=\&quot;Page-1\&quot;&gt;7Vpbb5swFP41PG4KGAh5XJKum7RuldrdHh1wiRuCkXGay6+fHUy4OAzSpTidKlUV52Af29/5ci5ODDBZbq4pTOY3JECRYQ2CjQGmhmWZtmUZ4m8QbDPNcGRnipDiQA4qFHd4h6RyILUrHKC0MpAREjGcVJU+iWPks4oOUkrW1WEPJKqumsAQKYo7H0aq9icO2DzTetaw0H9COJznK5vuKHuzhPlgeZJ0DgOyLqnAlQEmlBCWPS03ExQJ8HJcsnkfG94eNkZRzLpMwBDc+19v7r/ff/IW0AuiHzP2Tlp5gtFKHvjD7WeuuIYMreHWEDbH/P8NTBmi8iBsm6OznmOG7hLoC3nNGWCA8ZwtIy6Z/BGmSeaTB7xBfBtjuRqiDG0aj2EewOGsQmSJGBUbkRM8J5sh+WTZEt51yTtSNS85JtdByYfwYLiAjD9I1E5A0FIRDMVRrMFXDp2pQMZNcu5yYdwC3hmwAmYVLPsIWKbVJ1rgb2hdEFLA0o2U3YjUhXFKN1BOI1DWRQFlurqR8hSkFIB4kkr2iMBtQrA46DhdIOaL/Q6EkCVolz/u3yN69cTxSCVse91+287YcKZc84CjaEIiQrkyJrGAniJuBc72SwqblDDISnKCKOYHRmKKj8Qat4VmnMYwuSe32ebO5iunPavYR1xlv5SrRm+u6uoqT7Or8kr1zVftvjoSAvv1lVrvfk+NiWN41iqE/MWCROhxQdZQcaGGUtfpEJV6rXVNtXy7IXFIpvy0biRYPeM9ghuy/fkVjTP+HD8QuoT+I+JWiACD7hBbQ7qDMXoUvR2FKUaC400fIX8b4ThAFLQn8RlZ8ZHBl9lBAf1FSIX224pxM0jq5cePJ+yz+M0d1vwGjmR+cMRx5uDFPOe2BykUBx9ExyxAjmCaYr8KJz893f6S0WQv/BbCeycXp5vyy+lWStlCKFAa7Rqe3PuQhoi1FcUq7iVcnSOw5jqKIsjwU3Ubx6CWK2TR8OBW023IPLmJlKyoj+SscideM2TVK0OnZijDQTHEvbNvyfNhMi00btiyj2+4cV+18dXh/CHbQMHCgwv+gZgditKXIibaYPYrt8GfS7O4VEwSwulkztjwt6N3JD24KNLXQ9T/Rnrg9sH6DvV9v6wfXhztrTfan0L7/CYhp/Gghfa18XYfwT5nuRbaC6nU8Zy7NDG1hmkXnKk2cev366AbX89GEbXFOJ0ievO6o5MIdj39PTdwKc1nnVFnClx2nXAtgUsZ30vgUm/jNefr3tgMusa/hp5YD+3zKu5k2tujmiGzH9rXys4Lob3GWwPNtLdfJe2fm/V1BfuW3kwL6T2V9P9+ybkNdlj8poQrZukO0tVrv+Ksdg8j7Rec3vCcoaqITr/L7zS1FhkjtbXCVsO3EKcGGbN2LW6O+m0tvOdeuqR8Y+zSr8a1dh0vdjXetf3s+5aw1qWcmom4WPzwLxte/HwSXP0B&lt;/diagram&gt;&lt;/mxfile&gt;&quot;,&quot;toolbar&quot;:&quot;pages zoom layers lightbox&quot;,&quot;page&quot;:0}"></div>
-<script type="text/javascript" src="https://app.diagrams.net/js/viewer-static.min.js"></script>
-</body>
-</html>
+![](https://github.com/KarolStryczek/AgentSystem/blob/dev/wiki/systemy_rozproszone.png)
