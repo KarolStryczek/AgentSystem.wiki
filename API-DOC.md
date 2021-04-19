@@ -4,3 +4,5 @@ Usługa kolejkowa:
 
 Agent:
  - Nadanie obszaru
+ - Rozpoczęcie wyznaczania trasy
+ - Informacja, o żądaniu wyznaczenia trasy
