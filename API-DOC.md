@@ -7,5 +7,8 @@ Agent:
  - Rozpoczęcie wyznaczania trasy
  - Informacja o evencie (żądanie kontynuowania wyznaczania trasy)
 
+Nadanie obszaru:
+
+
 API Gateway:
  - Odebranie finalnej trasy
